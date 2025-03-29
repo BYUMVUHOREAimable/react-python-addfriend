@@ -28,6 +28,8 @@ def index(filename):
 # api routes
 import routes
 
+import utils.transport
+import utils.session
 with app.app_context():
   db.create_all()
 
